@@ -1,0 +1,6 @@
+@ArlebERP.Accounting.API_HostAddress = http://localhost:5197
+
+GET {{ArlebERP.Accounting.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
